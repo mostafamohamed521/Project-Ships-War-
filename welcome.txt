@@ -1,0 +1,13 @@
+            _____________________________________________________________________
+           |                                                                     |
+           |                   <<  Welcome To Maze Game  >>                      |
+           |                                                                     |
+           |         INSTRUCTIONS:                                               |
+           |                                                                     |
+           | - Objective: Destroy all enemy ships by guessing their coordinates. |
+           | - Input coordinates like: A1 or C5 or G7 (Letter then Digit).       |
+           | - Each player places 10 ships on a 7×7 grid (rows A–G, columns 1–7) |
+           | - First to reduce opponent's score to 0 wins.                       |
+           |                                                                     |
+           |                press {p} to go play:-                               |
+           |_____________________________________________________________________|
